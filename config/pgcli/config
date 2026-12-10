@@ -1,0 +1,31 @@
+# Overrides only: pgcli merges this over its packaged pgclirc
+[main]
+multi_line = False
+multi_line_mode = psql
+generate_aliases = True
+keyword_casing = lower
+syntax_style = vim
+vi = True
+less_chatty = True
+use_local_timezone = False
+
+# ANSI names resolve to the terminal palette (config/alacritty/colors.toml)
+[colors]
+completion-menu.completion.current = 'bg:ansiblue ansiblack'
+completion-menu.completion = 'bg:ansiblack ansigray'
+completion-menu.meta.completion.current = 'bg:ansiblue ansiblack'
+completion-menu.meta.completion = 'bg:ansiblack ansibrightblack'
+completion-menu.multi-column-meta = 'bg:ansiblack ansibrightblack'
+scrollbar.arrow = 'bg:ansiblack'
+scrollbar = 'bg:ansibrightblack'
+selected = 'bg:ansibrightblack ansiblack'
+search = 'bg:ansiyellow ansiblack'
+search.current = 'bg:ansigreen ansiblack'
+bottom-toolbar = 'bg:ansiblack ansibrightblack'
+bottom-toolbar.off = 'bg:ansiblack ansibrightblack'
+bottom-toolbar.on = 'bg:ansiblack ansigray'
+bottom-toolbar.transaction.valid = 'bg:ansiblack ansigreen bold'
+bottom-toolbar.transaction.failed = 'bg:ansiblack ansired bold'
+# Table output is rendered by Pygments in truecolor, where ANSI names lose the palette
+output.header = '#78cee9 bold'
+output.null = '#82878b'
