@@ -9,7 +9,7 @@ vi = True
 less_chatty = True
 use_local_timezone = False
 
-# ANSI names resolve to the terminal palette (config/alacritty/colors.toml)
+# ANSI names resolve to the terminal palette (config/ghostty/config.ghostty)
 [colors]
 completion-menu.completion.current = 'bg:ansiblue ansiblack'
 completion-menu.completion = 'bg:ansiblack ansigray'

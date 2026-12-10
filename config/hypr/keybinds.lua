@@ -117,11 +117,11 @@ hl.bind(mainMod .. " + " .. secondMod .. " + left",  shortcuts.tabSwitch("CTRL +
 hl.bind(secondMod .. " + SHIFT + L", shortcuts.tabSwitch("CTRL"))
 hl.bind(secondMod .. " + SHIFT + H", shortcuts.tabSwitch("CTRL + SHIFT"))
 
--- Use Alt+[H/J/K/L] for Left/Down/Up/Right in all applications (except Alacritty)
-hl.bind(secondMod .. " + K", shortcuts.sendKeyUnless("", "Up",    "ALT", "K", "Alacritty"), { repeating = true })
-hl.bind(secondMod .. " + J", shortcuts.sendKeyUnless("", "Down",  "ALT", "J", "Alacritty"), { repeating = true })
-hl.bind(secondMod .. " + H", shortcuts.sendKeyUnless("", "Left",  "ALT", "H", "Alacritty"), { repeating = true })
-hl.bind(secondMod .. " + L", shortcuts.sendKeyUnless("", "Right", "ALT", "L", "Alacritty"), { repeating = true })
+-- Use Alt+[H/J/K/L] for Left/Down/Up/Right in all applications (except Ghostty)
+hl.bind(secondMod .. " + K", shortcuts.sendKeyUnless("", "Up",    "ALT", "K", "com.mitchellh.ghostty"), { repeating = true })
+hl.bind(secondMod .. " + J", shortcuts.sendKeyUnless("", "Down",  "ALT", "J", "com.mitchellh.ghostty"), { repeating = true })
+hl.bind(secondMod .. " + H", shortcuts.sendKeyUnless("", "Left",  "ALT", "H", "com.mitchellh.ghostty"), { repeating = true })
+hl.bind(secondMod .. " + L", shortcuts.sendKeyUnless("", "Right", "ALT", "L", "com.mitchellh.ghostty"), { repeating = true })
 
 -- Color picker
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("hyprpicker -f hex - | wl-copy -n"))

@@ -1,2 +1,2 @@
 # Read by xdg-terminal-exec, which GLib uses to start Terminal=true apps
-Alacritty.desktop
+com.mitchellh.ghostty.desktop

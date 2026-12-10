@@ -2,7 +2,7 @@ configuration {
     modes: "drun,run,calc,emoji,filesearch";
     show-icons: true;
     icon-theme: "Papirus-Dark";
-    terminal: "alacritty";
+    terminal: "ghostty";
     disable-history: false;
     max-history-size: 25;
 

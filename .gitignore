@@ -1,4 +1,5 @@
 .DS_Store
 /config/alacritty/custom.toml
+/config/ghostty/custom.ghostty
 /config/sway/custom.conf
 /config/yazi/*.toml-*

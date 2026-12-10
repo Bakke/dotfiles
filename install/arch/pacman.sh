@@ -21,7 +21,6 @@ apps=(
     ncdu
     btop
     yazi
-    ueberzugpp # Image preview in Yazi
     resvg # SVG preview in Yazi
     rofi
     rofi-calc
@@ -46,8 +45,9 @@ apps=(
     7zip
     unzip
     rust
-    alacritty
-    xdg-terminal-exec # Starts Terminal=true apps in Alacritty, see config/xdg-terminals.list
+    ghostty
+    alacritty # Fallback terminal
+    xdg-terminal-exec # Starts Terminal=true apps in Ghostty, see config/xdg-terminals.list
     zenity # Dialog boxes
     nautilus # File manager
     sushi # Preview files in Nautilus
