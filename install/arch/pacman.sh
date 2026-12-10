@@ -46,6 +46,7 @@ apps=(
     unzip
     rust
     alacritty
+    xdg-terminal-exec # Starts Terminal=true apps in Alacritty, see config/xdg-terminals.list
     zenity # Dialog boxes
     nautilus # File manager
     sushi # Preview files in Nautilus

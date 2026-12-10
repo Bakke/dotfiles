@@ -152,6 +152,11 @@ configuration {
         directories-first: true;
         sorting-method:    "name";
     }
+
+    drun {
+        // GIO ignores `terminal` above and picks its own for Terminal=true apps
+        gio-launch: false;
+    }
 }
 
 @theme "theme.rasi"

@@ -1,4 +1,4 @@
-# Shadows the packaged entry, which needs a terminal that neither xdg-open nor GLib finds
+# Shadows the packaged entry, which needs a terminal that xdg-open does not provide
 [Desktop Entry]
 Name=Neovim
 GenericName=Text Editor
