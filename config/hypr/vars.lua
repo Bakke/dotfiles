@@ -2,7 +2,7 @@
 -- Replaces hyprlang's `$var` globals, which lua has no equivalent for.
 
 return {
-    terminal    = "alacritty",
+    terminal    = "ghostty",
     fileManager = "nautilus",
     menu        = 'rofi -show drun -kb-secondary-copy "" -kb-custom-1 Ctrl+c -emoji-mode copy',
 

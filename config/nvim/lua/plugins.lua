@@ -121,6 +121,10 @@ return {
     -- Fuzzy finder
     -----------------------------------------------------------------------
     "ibhagwan/fzf-lua", -- Config: after/plugin/fzf-lua.lua
+    {
+        "folke/snacks.nvim", -- Image previews in fzf-lua; needs a Kitty graphics terminal (Ghostty)
+        opts = { image = { enabled = true, doc = { enabled = false } } },
+    },
 
     -----------------------------------------------------------------------
     -- Completion + snippets

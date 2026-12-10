@@ -35,16 +35,3 @@ hl.window_rule({
 
     stay_focused = true,
 })
-
-hl.window_rule({
-    name  = "ueberzugpp",
-    match = { class = "ueberzugpp.*" },
-
-    float       = true,
-    no_blur     = true,
-    no_anim     = true,
-    no_shadow   = true,
-    border_size = 0,
-    pin         = false,
-    no_focus    = true,
-})

@@ -2,6 +2,12 @@ local fzf = require('fzf-lua')
 local actions = fzf.actions
 vim.g.fzf_history_dir = '~/.local/share/fzf-history'
 
+-- Preview svg as an image; adding it to snacks' formats would also stop svg files opening as text
+local supports_file = Snacks.image.supports_file
+Snacks.image.supports_file = function(file)
+    return file:lower():match('%.svg$') ~= nil or supports_file(file)
+end
+
 fzf.setup({
     -- "hide",
     defaults = {
@@ -12,16 +18,6 @@ fzf.setup({
         noignore = true,
         rg_opts = [[--color=never --hidden --no-ignore --files -g "!.git" -g "!node_modules" -g "!^plugins"]],
         fd_opts = [[--color=never --hidden --no-ignore --type f --type l --exclude .git --exclude node_modules --exclude /plugins/*]],
-    },
-    previewers = {
-        builtin = {
-            extensions = {
-                ["png"] = { "ueberzugpp" },
-                ["svg"] = { "ueberzugpp" },
-                ["jpg"] = { "ueberzugpp" },
-                ["gif"] = { "ueberzugpp" },
-            },
-        },
     },
     winopts = {
         height = 0.90,
