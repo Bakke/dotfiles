@@ -10,14 +10,6 @@ linemode = "size_and_mtime"
 edit = [
     { run = 'nvim "$@"', block = true, for = "unix" },
 ]
-open = [
-    { run = 'xdg-open "$@"', desc = "Open" },
-]
-
-[open]
-prepend_rules = [
-    { mime = "video/*", use = "open" },
-]
 
 [plugin]
 prepend_preloaders = [

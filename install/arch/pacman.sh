@@ -49,6 +49,8 @@ apps=(
     zenity # Dialog boxes
     nautilus # File manager
     sushi # Preview files in Nautilus
+    loupe # Image viewer, see config/mimeapps.list
+    papers # PDF viewer, see config/mimeapps.list
     nwg-look # GTK theme and icons manager
     rclone
     fuse3 # For Filen mounting

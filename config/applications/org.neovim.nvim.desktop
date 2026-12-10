@@ -1,0 +1,13 @@
+# Shadows the packaged entry, which needs a terminal that neither xdg-open nor GLib finds
+[Desktop Entry]
+Name=Neovim
+GenericName=Text Editor
+Comment=Edit text files
+TryExec=nvim
+Exec=alacritty -e nvim %F
+Terminal=false
+Type=Application
+Icon=nvim
+Categories=Utility;TextEditor;Development;
+StartupNotify=false
+MimeType=text/plain;

@@ -54,6 +54,7 @@ link "$HOME/.dotfiles/config/sesh" "$HOME/.config/sesh"
 link "$HOME/.dotfiles/config/alacritty" "$HOME/.config/alacritty"
 link "$HOME/.dotfiles/config/sql-language-server" "$HOME/.config/sql-language-server"
 link "$HOME/.dotfiles/config/mimeapps.list" "$HOME/.config/mimeapps.list"
+link "$HOME/.dotfiles/config/applications/org.neovim.nvim.desktop" "$HOME/.local/share/applications/org.neovim.nvim.desktop"
 
 # File link, not the directory: pgcli keeps its history and log next to the config
 mkdir -p "$HOME/.config/pgcli"
