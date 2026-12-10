@@ -8,19 +8,15 @@ linemode = "size_and_mtime"
 
 [opener]
 edit = [
-    { run = 'nvim "$@"', block = true, for = "unix" },
+    { run = "nvim %s", block = true, for = "unix" },
+]
+# Not xdg-open: on Hyprland it stays a running task until the viewer closes
+open = [
+    { run = "gio open %s1", desc = "Open", for = "linux" },
 ]
 
 [plugin]
-prepend_preloaders = [
-    # Office Documents
-    { mime = "application/openxmlformats-officedocument.*", run = "office" },
-    { mime = "application/oasis.opendocument.*", run = "office" },
-    { mime = "application/ms-*", run = "office" },
-    { mime = "application/msword", run = "office" },
-    # { name = "*.docx", run = "office" },
-]
-
+# No office preloader: it would convert every visible office file, not only the hovered one
 prepend_previewers = [
     # Office Documents
     { mime = "application/openxmlformats-officedocument.*", run = "office" },
