@@ -1,0 +1,15 @@
+Include ~/.ssh/config.local
+
+Host github.com
+    IdentityFile ~/.ssh/id_github
+    IdentitiesOnly yes
+
+Host bitbucket.org ssh.bitbucket.org
+    HostName ssh.bitbucket.org
+    IdentityFile ~/.ssh/id_bitbucket
+    IdentitiesOnly yes
+
+Host *
+    AddKeysToAgent yes
+    IdentitiesOnly yes
+    IdentityFile none
