@@ -1,1 +1,2 @@
-alias open='xdg-open'
+# Not xdg-open: on Hyprland it runs the handler in the foreground
+alias open='gio open'
