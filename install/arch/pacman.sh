@@ -22,6 +22,7 @@ apps=(
     btop
     yazi
     ueberzugpp # Image preview in Yazi
+    resvg # SVG preview in Yazi
     rofi
     rofi-calc
     rofi-emoji
