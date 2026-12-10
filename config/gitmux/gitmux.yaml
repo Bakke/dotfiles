@@ -1,15 +1,15 @@
 tmux:
   symbols:
-    branch: '⎇ '
+    branch: ' '
     hashprefix: ':'
     ahead: ↑·
     behind: ↓·
     staged: '● '
-    conflict: '✖ '
-    modified: '✚ '
+    conflict: '✗ '
+    modified: '+ '
     untracked: '… '
-    stashed: '⚑ '
-    clean: ✔
+    stashed: '≡ '
+    clean: 
     insertions: Σ
     deletions: Δ
   styles:
